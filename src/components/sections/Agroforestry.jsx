@@ -1,6 +1,4 @@
 import React from 'react';
-import SectionTitle from '../ui/SectionTitle';
-import Card from '../ui/Card';
 
 const Agroforestry = () => {
   const systems = [
